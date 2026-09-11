@@ -1,0 +1,373 @@
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+  width: 100%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+  padding: 120px 24px;
+
+  color: #f5f5f5;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.about-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  margin-bottom: 50px;
+}
+
+.about-header h2 {
+  margin: 0;
+
+  font-size: 48px;
+  line-height: 1;
+
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 12px;
+
+  color: #22c55e;
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.section-label span {
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+
+  background: #22c55e;
+
+  box-shadow:
+    0 0 10px rgba(34, 197, 94, 0.7);
+}
+
+.about-number {
+  color: #444;
+
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+
+  gap: 80px;
+
+  align-items: center;
+}
+
+
+/* =========================
+   ABOUT TEXT
+========================= */
+
+.about-text {
+  max-width: 650px;
+}
+
+.about-text h3 {
+  margin: 0 0 28px;
+
+  font-size: 32px;
+  line-height: 1.15;
+
+  letter-spacing: -1.5px;
+}
+
+.about-text h3 span {
+  color: #666;
+}
+
+.about-text p {
+  max-width: 600px;
+
+  margin-bottom: 18px;
+
+  color: #777;
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+
+/* =========================
+   PROFILE CARD
+========================= */
+
+.about-profile {
+  min-height: 330px;
+
+  padding: 28px;
+
+  border: 1px solid #1b211d;
+  border-radius: 6px;
+
+  background:
+    radial-gradient(
+      circle at 50% 40%,
+      rgba(34, 197, 94, 0.08),
+      transparent 55%
+    ),
+    #0d0f0e;
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.3);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+
+/* Profile top */
+
+.profile-top {
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+
+  margin-bottom: auto;
+
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+.profile-status {
+  color: #22c55e;
+}
+
+
+/* Initials */
+
+.profile-icon {
+  width: 80px;
+  height: 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+  border: 1px solid #294132;
+  border-radius: 50%;
+
+  background: #101511;
+
+  color: #22c55e;
+
+  font-size: 22px;
+  font-weight: 800;
+
+  box-shadow:
+    0 0 35px rgba(34, 197, 94, 0.08);
+}
+
+
+/* Name */
+
+.about-profile h3 {
+  margin: 0;
+
+  font-size: 19px;
+  letter-spacing: -0.5px;
+}
+
+.about-profile > p {
+  margin-top: 6px;
+
+  color: #666;
+
+  font-size: 9px;
+}
+
+
+/* Divider */
+
+.profile-line {
+  width: 80%;
+
+  height: 1px;
+
+  margin: 22px 0;
+
+  background: #1c211e;
+}
+
+
+/* Stack */
+
+.profile-stack {
+  display: flex;
+  gap: 6px;
+}
+
+.profile-stack span {
+  padding: 5px 8px;
+
+  border: 1px solid #202721;
+  border-radius: 3px;
+
+  color: #666;
+
+  font-size: 7px;
+}
+
+
+/* =========================
+   STATS
+========================= */
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 10px;
+
+  margin-top: 70px;
+}
+
+.stat-card {
+  padding: 25px;
+
+  border: 1px solid #191c1a;
+  border-radius: 5px;
+
+  background: #0c0e0d;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: border-color 0.2s ease;
+}
+
+.stat-card:hover {
+  border-color: #2b4031;
+}
+
+.stat-number {
+  color: #22c55e;
+
+  font-size: 22px;
+  font-weight: 700;
+
+  letter-spacing: -0.5px;
+}
+
+.stat-label {
+  margin-top: 8px;
+
+  color: #555;
+
+  font-size: 8px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+  .about-content {
+    grid-template-columns: 1fr;
+
+    gap: 50px;
+  }
+
+  .about-profile {
+    max-width: 500px;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .about-section {
+    padding: 80px 18px;
+  }
+
+  .about-header h2 {
+    font-size: 38px;
+  }
+
+  .about-number {
+    display: none;
+  }
+
+  .about-text h3 {
+    font-size: 26px;
+  }
+
+  .about-text p {
+    font-size: 11px;
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat-card {
+    padding: 18px;
+  }
+
+}
+.profile-icon {
+  width: 150px;
+  height: 150px;
+
+  margin: 35px auto 25px;
+
+  border-radius: 50%;
+  overflow: hidden;
+
+  border: 1px solid rgba(34, 197, 94, 0.3);
+
+  background: #111413;
+}
+
+.profile-icon img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
